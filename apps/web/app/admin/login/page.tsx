@@ -1,0 +1,1 @@
+import Admin from "../page";export default function Login(){return <Admin/>}
