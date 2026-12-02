@@ -21,6 +21,7 @@ export function useLiveContent<T=any>(collection:string){
  useEffect(()=>{
   load();
   const supabase=supabaseBrowser();
+  if(!supabase)return;
   const channelId=`live-${collection}-${Math.random().toString(36).slice(2)}`;
   const ch=supabase
    .channel(channelId)
