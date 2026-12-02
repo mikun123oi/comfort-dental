@@ -1,0 +1,1 @@
+import {FAQList,PageHead} from "@/components/ContentPage";export default function FAQ(){return <><PageHead title="Questions, answered." description="Helpful information about POS withdrawals, transfers, deposits, fees, security, receipts and cash availability."/><section className="container section"><FAQList/></section></>}

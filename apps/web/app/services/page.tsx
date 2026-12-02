@@ -1,0 +1,1 @@
+import {PageHead,ServicesGrid} from "@/components/ContentPage";export default function Services(){return <><PageHead title="POS services for everyday needs." description="Explore the services currently offered at Toyin CashPoint. Service availability and fees may vary; contact us to confirm before your visit."/><section className="container section"><ServicesGrid/></section></>}
