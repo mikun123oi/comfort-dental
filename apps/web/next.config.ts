@@ -1,3 +1,12 @@
 import type { NextConfig } from "next";
-const nextConfig: NextConfig = { images: { remotePatterns: [{ protocol: "https", hostname: "**.supabase.co" }] } };
+
+const apiOrigin = (process.env.API_ORIGIN || "http://localhost:4000").replace(/\/$/, "");
+
+const nextConfig: NextConfig = {
+  images: { remotePatterns: [{ protocol: "https", hostname: "**.supabase.co" }] },
+  async rewrites() {
+    return [{ source: "/api/:path*", destination: `${apiOrigin}/:path*` }];
+  },
+};
+
 export default nextConfig;
